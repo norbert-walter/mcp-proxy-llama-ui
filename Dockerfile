@@ -34,5 +34,6 @@ COPY supervisord.conf /etc/supervisord.conf
 
 # Expose ports for all MCP servers
 EXPOSE 8091 8092 8093 8094
+RUN mkdir -p /data
 
 CMD ["/usr/local/bin/supervisord", "-c", "/etc/supervisord.conf"]
