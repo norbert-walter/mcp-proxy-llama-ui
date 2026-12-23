@@ -8,10 +8,10 @@ FROM python:3.12-slim
 # Install supervisor + mcp-proxy + all MCP servers
 RUN pip install --no-cache-dir \
         supervisor \
-        mcp-proxy \
-        mcp-server-fetch \
-        mcp-server-time \
-        "duckduckgo-mcp-server[browser]"
+        mcp-proxy==0.15.3 \
+        mcp-server-fetch==2026.10.10 \
+        mcp-server-time==2026.10.10 \
+        "duckduckgo-mcp-server[browser]==0.6.1"
 
 # Install mcp-file-edit from GitHub (no PyPI package available)
 # asyncssh depends on cryptography/cffi → temporary build tools required
